@@ -2301,6 +2301,7 @@ export interface UpdateStatus {
   edge: ReleaseInfo | null;
   channel: 'stable' | 'edge';
   updateAvailable: boolean;
+  macDownloadUrl?: string;
 }
 
 export interface UpdateCheckSettings {
